@@ -16,7 +16,6 @@
 <img src="https://img.shields.io/badge/team-10x%20engineers-ff69b4?style=flat-square&logo=github&logoColor=white" alt="10x engineers" />
 <img src="https://img.shields.io/badge/code%20review-ruthless-black?style=flat-square&logo=codereview&logoColor=white" alt="Ruthless code review" />
 <img src="https://img.shields.io/badge/works%20on-my%20machine-yellow?style=flat-square&logo=windowsterminal&logoColor=black" alt="Works on my machine" />
-<img src="https://img.shields.io/badge/deploys-friday%20afternoon-critical?style=flat-square&logo=githubactions&logoColor=white" alt="Friday deploys" />
 
 </div>
 
