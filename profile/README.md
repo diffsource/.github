@@ -17,6 +17,12 @@
 <img src="https://img.shields.io/badge/code%20review-ruthless-black?style=flat-square&logo=codereview&logoColor=white" alt="Ruthless code review" />
 <img src="https://img.shields.io/badge/works%20on-my%20machine-yellow?style=flat-square&logo=windowsterminal&logoColor=black" alt="Works on my machine" />
 
+<img src="https://img.shields.io/badge/Rust-blazingly%20fast-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/Go-cloud%20native-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/Zig-no%20hidden%20control%20flow-F7A41D?style=for-the-badge&logo=zig&logoColor=white" alt="Zig" />
+<img src="https://img.shields.io/badge/TypeScript-strict%20mode-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Haskell-pure%20functions%20only-5D4F85?style=for-the-badge&logo=haskell&logoColor=white" alt="Haskell" />
+
 </div>
 
 ---
@@ -36,6 +42,11 @@ No telemetry, no accounts, no clutter: download, run, done.
       <h3><a href="https://github.com/diffsource/winBar">🪟 winBar</a></h3>
       <p>Make the Windows 11 taskbar yours. Transparent, tinted, blur or acrylic styles,
       toggle taskbar elements, auto-hide and more. Lives in the tray and keeps your style active.</p>
+      <p><b>🆕 What's new</b></p>
+      <ul>
+        <li><b>Experimental:</b> hide parts of the system tray: clock &amp; date, quick settings (Wi-Fi/volume/battery), tray icons, language indicator, or the whole tray</li>
+        <li>Transparency now survives an Explorer restart</li>
+      </ul>
       <p>
         <img src="https://img.shields.io/github/stars/diffsource/winBar?style=flat-square&color=2c5364" alt="Stars" />
         <img src="https://img.shields.io/github/v/release/diffsource/winBar?style=flat-square&color=203a43&label=release" alt="Release" />
