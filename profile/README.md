@@ -6,6 +6,19 @@
 <a href="https://github.com/diffsource/winBar"><img src="https://img.shields.io/badge/platform-Windows%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 11" /></a>
 <a href="https://github.com/diffsource/winBar"><img src="https://img.shields.io/badge/built%20with-C%23%20%2F%20.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# / .NET" /></a>
 
+<img src="https://img.shields.io/badge/status-shipping%20daily-brightgreen?style=flat-square&logo=rocket&logoColor=white" alt="Shipping daily" />
+<img src="https://img.shields.io/badge/uptime-99.999%25%20(vibes)-success?style=flat-square" alt="Uptime" />
+<img src="https://img.shields.io/badge/enterprise-grade-blueviolet?style=flat-square&logo=databricks&logoColor=white" alt="Enterprise grade" />
+<img src="https://img.shields.io/badge/scale-planet--sized-orange?style=flat-square&logo=planetscale&logoColor=white" alt="Planet-sized" />
+<img src="https://img.shields.io/badge/powered%20by-caffeine-6F4E37?style=flat-square&logo=buymeacoffee&logoColor=white" alt="Powered by caffeine" />
+<img src="https://img.shields.io/badge/bugs-0%20(known)-red?style=flat-square&logo=bugatti&logoColor=white" alt="Bugs" />
+<img src="https://img.shields.io/badge/HQ-the%20cloud%E2%84%A2-87CEEB?style=flat-square&logo=icloud&logoColor=white" alt="HQ" />
+<img src="https://img.shields.io/badge/team-10x%20engineers-ff69b4?style=flat-square&logo=github&logoColor=white" alt="10x engineers" />
+<img src="https://img.shields.io/badge/code%20review-ruthless-black?style=flat-square&logo=codereview&logoColor=white" alt="Ruthless code review" />
+<img src="https://img.shields.io/badge/works%20on-my%20machine-yellow?style=flat-square&logo=windowsterminal&logoColor=black" alt="Works on my machine" />
+<img src="https://img.shields.io/badge/deploys-friday%20afternoon-critical?style=flat-square&logo=githubactions&logoColor=white" alt="Friday deploys" />
+<img src="https://img.shields.io/badge/AI-powered%E2%84%A2-00A67E?style=flat-square&logo=openai&logoColor=white" alt="AI powered" />
+
 </div>
 
 ---
