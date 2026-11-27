@@ -5,6 +5,8 @@
 <a href="https://github.com/diffsource"><img src="https://img.shields.io/badge/open%20source-%E2%9D%A4-2c5364?style=for-the-badge" alt="Open source" /></a>
 <a href="https://github.com/diffsource/winBar"><img src="https://img.shields.io/badge/platform-Windows%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 11" /></a>
 <a href="https://github.com/diffsource/winBar"><img src="https://img.shields.io/badge/built%20with-C%23%20%2F%20.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# / .NET" /></a>
+<img src="https://img.shields.io/badge/Rust-blazingly%20fast-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/TypeScript-strict%20mode-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
 
 <img src="https://img.shields.io/badge/status-shipping%20daily-brightgreen?style=flat-square&logo=rocket&logoColor=white" alt="Shipping daily" />
 <img src="https://img.shields.io/badge/uptime-99.999%25%20(vibes)-success?style=flat-square" alt="Uptime" />
@@ -16,12 +18,6 @@
 <img src="https://img.shields.io/badge/team-10x%20engineers-ff69b4?style=flat-square&logo=github&logoColor=white" alt="10x engineers" />
 <img src="https://img.shields.io/badge/code%20review-ruthless-black?style=flat-square&logo=codereview&logoColor=white" alt="Ruthless code review" />
 <img src="https://img.shields.io/badge/works%20on-my%20machine-yellow?style=flat-square&logo=windowsterminal&logoColor=black" alt="Works on my machine" />
-
-<img src="https://img.shields.io/badge/Rust-blazingly%20fast-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/Go-cloud%20native-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-<img src="https://img.shields.io/badge/Zig-no%20hidden%20control%20flow-F7A41D?style=for-the-badge&logo=zig&logoColor=white" alt="Zig" />
-<img src="https://img.shields.io/badge/TypeScript-strict%20mode-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Haskell-pure%20functions%20only-5D4F85?style=for-the-badge&logo=haskell&logoColor=white" alt="Haskell" />
 
 </div>
 
