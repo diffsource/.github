@@ -17,7 +17,6 @@
 <img src="https://img.shields.io/badge/code%20review-ruthless-black?style=flat-square&logo=codereview&logoColor=white" alt="Ruthless code review" />
 <img src="https://img.shields.io/badge/works%20on-my%20machine-yellow?style=flat-square&logo=windowsterminal&logoColor=black" alt="Works on my machine" />
 <img src="https://img.shields.io/badge/deploys-friday%20afternoon-critical?style=flat-square&logo=githubactions&logoColor=white" alt="Friday deploys" />
-<img src="https://img.shields.io/badge/AI-powered%E2%84%A2-00A67E?style=flat-square&logo=openai&logoColor=white" alt="AI powered" />
 
 </div>
 
