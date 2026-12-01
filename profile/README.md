@@ -36,12 +36,14 @@ No telemetry, no accounts, no clutter: download, run, done.
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/diffsource/winBar">🪟 winBar</a></h3>
-      <p>Make the Windows 11 taskbar yours. Transparent, tinted, blur or acrylic styles,
-      toggle taskbar elements, auto-hide and more. Lives in the tray and keeps your style active.</p>
+      <p>A lightweight Windows 11 taskbar customizer: glass themes, app stacks with live previews,
+      window workspaces, per-monitor layouts, a focus lens, an on-demand system tray and a styled clock.
+      Runs locally, no account, no telemetry.</p>
       <p><b>🆕 What's new</b></p>
       <ul>
-        <li><b>Experimental:</b> hide parts of the system tray: clock &amp; date, quick settings (Wi-Fi/volume/battery), tray icons, language indicator, or the whole tray</li>
-        <li>Transparency now survives an Explorer restart</li>
+        <li><b>v1.7:</b> selectable taskbar entrance animations for auto-hide (Rise, Fade, Glide and fade)</li>
+        <li><b>v1.6:</b> icon hover motion (Gentle zoom, Lift, Quick pop) and cleaner blur rendering</li>
+        <li><b>v1.5:</b> Alt-only system tray items and the new adaptive Clarity theme</li>
       </ul>
       <p>
         <img src="https://img.shields.io/github/stars/diffsource/winBar?style=flat-square&color=2c5364" alt="Stars" />
@@ -50,8 +52,20 @@ No telemetry, no accounts, no clutter: download, run, done.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>✨ More coming soon</h3>
-      <p>New projects are in the works. Watch this org to see them first.</p>
+      <h3><a href="https://github.com/diffsource/eyetracker">👁️ Eyetracker</a></h3>
+      <p>Webcam eye tracking for the desktop. Estimates where you are looking on screen with a regular
+      webcam, no special hardware. 13-point calibration, a click-through desktop overlay and a full-screen test.</p>
+      <p><b>🆕 New project</b></p>
+      <ul>
+        <li>MediaPipe face and iris landmarks, ridge-regression gaze model, One-Euro smoothing</li>
+        <li>Typical accuracy of 2–5% of screen width</li>
+        <li>Runs fully local: calibrations are stored as numbers, never images</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/github/stars/diffsource/eyetracker?style=flat-square&color=2c5364" alt="Stars" />
+        <img src="https://img.shields.io/badge/built%20with-Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
+        <img src="https://img.shields.io/github/last-commit/diffsource/eyetracker?style=flat-square&color=0f2027" alt="Last commit" />
+      </p>
     </td>
   </tr>
 </table>
